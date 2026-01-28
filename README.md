@@ -39,33 +39,42 @@
 git clone [https://github.com/Cherkasov-Egor/fast-eda.git](https://github.com/Cherkasov-Egor/fast-eda.git)
 cd fast-eda
 pip install -e .
+```
 
 Требования: Python 3.9+
 💻 Использование
+
 1. Базовый анализ
 
 Самый простой способ. Читает CSV файл и сохраняет графики в папку по умолчанию.
-Bash
+
+```Bash
 
 fast-eda analyze --input data/users.csv
+```
 
 2. Настройка вывода и корреляций
 
 Можно указать папку для отчетов и включить расчет матрицы корреляций.
-Bash
+
+```Bash
 
 fast-eda analyze -i data/transactions.csv -o ./my_reports --correlation
+```
 
 3. Помощь
 
 Посмотреть список всех команд и аргументов:
-Bash
+
+```Bash
 
 fast-eda --help
+```
 
 📊 Примеры генерируемых отчетов
 
 Утилита автоматически создает визуализации высокого качества, используя Seaborn и Matplotlib.
+
 1. Анализ распределений
 
 Автоматически определяет числовые колонки и строит гистограммы.
@@ -78,7 +87,8 @@ fast-eda --help
 ⚙️ Структура проекта
 
 Проект оформлен как полноценный Python-пакет с соблюдением инженерных практик.
-Plaintext
+
+```Plaintext
 
 fast-eda/
 ├── fast_eda/              # Исходный код пакета
@@ -94,6 +104,7 @@ fast-eda/
 ├── examples/              # Примеры данных
 ├── pyproject.toml         # Конфигурация сборки
 └── README.md              # Документация
+```
 
 🛠 Технический стек
 
